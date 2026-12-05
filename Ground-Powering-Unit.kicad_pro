@@ -211,6 +211,7 @@
       ],
       "track_widths": [
         0.0,
+        0.0,
         0.762,
         1.27
       ],
@@ -664,7 +665,7 @@
         "uuid": "63b2c836-08da-46d0-ba2b-3d7f0128728d"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R1,#PWR12,D1",
     "variants": []
   },
   "sheets": [
