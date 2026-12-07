@@ -1347,7 +1347,7 @@
 	)
 	(text "LED Current: 0.02A"
 		(exclude_from_sim no)
-		(at 109.728 122.936 0)
+		(at 109.474 132.334 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1405,9 +1405,9 @@
 		)
 		(uuid "568eebab-c6b8-467b-999c-c9b09db4e05c")
 	)
-	(text "Resistance: 9V/0.02A = ~470 Ohms (standard size)"
+	(text "Resistance: (9-6.4)/0.02 = ~220 Ohms (closest standard size)"
 		(exclude_from_sim no)
-		(at 109.982 125.222 0)
+		(at 111.252 136.652 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1447,9 +1447,9 @@
 		)
 		(uuid "64342cdf-6be6-4d15-8ad6-357c21f2c9c7")
 	)
-	(text "Red LED voltage drop: ~1.8V"
+	(text "Blue LED voltage drop: ~3.2V x2"
 		(exclude_from_sim no)
-		(at 109.728 127.508 0)
+		(at 109.728 134.62 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1487,16 +1487,6 @@
 		)
 		(uuid "9f97561c-22f4-4cf3-987d-cc02eec7af81")
 	)
-	(text "resistor power dissipation: (9 - 1.8) * 0.02 = 0.144W"
-		(exclude_from_sim no)
-		(at 109.22 129.794 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-		)
-		(uuid "a7e39c28-ab40-4566-92ed-1de523a463fd")
-	)
 	(text "Input Filtering"
 		(exclude_from_sim no)
 		(at 185.928 74.676 0)
@@ -1507,9 +1497,9 @@
 		)
 		(uuid "aa9853fd-3543-4033-96b8-8a7cb0e648e6")
 	)
-	(text "Safety margins: 0.5W"
+	(text "Safety margins: 0.25W"
 		(exclude_from_sim no)
-		(at 109.22 132.588 0)
+		(at 110.744 141.732 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1528,6 +1518,16 @@
 			)
 		)
 		(uuid "cb1423d8-f5bf-4796-acaf-385e228e1e28")
+	)
+	(text "Power dissapated: (9-6.4)^2 / 220 = 0.03W"
+		(exclude_from_sim no)
+		(at 108.712 139.192 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "cd4af998-1509-4ca4-b197-1fa393e38dfa")
 	)
 	(text "Safety margins: 1W"
 		(exclude_from_sim no)
@@ -1669,16 +1669,6 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 110.49) (xy 109.22 111.76)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5df1b063-0b0c-4a14-841b-cd30864e1032")
-	)
-	(wire
-		(pts
 			(xy 172.974 92.71) (xy 197.866 92.71)
 		)
 		(stroke
@@ -1696,6 +1686,16 @@
 			(type default)
 		)
 		(uuid "6a086fc9-c264-4bfe-a326-81f744c5f339")
+	)
+	(wire
+		(pts
+			(xy 109.22 101.6) (xy 109.22 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "72170850-2188-49b9-877e-598af5226f0f")
 	)
 	(wire
 		(pts
@@ -1747,6 +1747,16 @@
 		)
 		(uuid "da188053-422b-49f4-b296-48e490342a5b")
 	)
+	(wire
+		(pts
+			(xy 109.22 110.49) (xy 109.22 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4915723-9cc0-413a-a6ee-2725aa594cd1")
+	)
 	(polyline
 		(pts
 			(xy 74.676 95.504) (xy 76.2 93.98)
@@ -1759,13 +1769,13 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 101.6) (xy 109.22 102.87)
+			(xy 109.22 120.65) (xy 109.22 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "fe3eda71-ab28-419e-84f7-eb3cea08390c")
+		(uuid "fe430cac-7e5f-4767-b223-860b8eb5bf30")
 	)
 	(label "V2"
 		(at 88.646 105.156 0)
@@ -1933,7 +1943,7 @@
 	)
 	(symbol
 		(lib_id "Device:LED")
-		(at 109.22 106.68 90)
+		(at 109.22 116.84 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1941,10 +1951,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "027aa29b-efcf-4b2d-9e0a-ec5433e9d795")
 		(property "Reference" "D1"
-			(at 113.03 106.9974 90)
+			(at 113.03 115.57 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1954,8 +1963,8 @@
 				(justify right)
 			)
 		)
-		(property "Value" "RED_LED"
-			(at 113.03 109.5374 90)
+		(property "Value" "BLUE_LED"
+			(at 113.03 118.11 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1966,7 +1975,7 @@
 			)
 		)
 		(property "Footprint" "Connector_JST:JST_PH_S2B-PH-K_1x02_P2.00mm_Horizontal"
-			(at 109.22 106.68 0)
+			(at 109.22 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1977,7 +1986,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 106.68 0)
+			(at 109.22 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1988,7 +1997,7 @@
 			)
 		)
 		(property "Description" "Light emitting diode"
-			(at 109.22 106.68 0)
+			(at 109.22 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1999,7 +2008,7 @@
 			)
 		)
 		(property "Sim.Pins" "1=K 2=A"
-			(at 109.22 106.68 0)
+			(at 109.22 116.84 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2585,7 +2594,7 @@
 	)
 	(symbol
 		(lib_id "Device:R")
-		(at 109.22 97.79 0)
+		(at 109.22 106.68 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2596,7 +2605,7 @@
 		(fields_autoplaced yes)
 		(uuid "5887551a-cf76-401c-9015-da11b492df1c")
 		(property "Reference" "R1"
-			(at 111.76 96.5199 0)
+			(at 111.76 105.4099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2606,8 +2615,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "470"
-			(at 111.76 99.0599 0)
+		(property "Value" "220"
+			(at 111.76 107.9499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2617,8 +2626,8 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_THT:R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal"
-			(at 107.442 97.79 90)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
+			(at 107.442 106.68 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2629,7 +2638,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 97.79 0)
+			(at 109.22 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2640,7 +2649,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 109.22 97.79 0)
+			(at 109.22 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2997,7 +3006,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 109.22 111.76 0)
+		(at 109.22 123.19 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3008,7 +3017,7 @@
 		(fields_autoplaced yes)
 		(uuid "96aa9dd6-8b39-48ba-91ea-42b0b54e5ffe")
 		(property "Reference" "#PWR012"
-			(at 109.22 118.11 0)
+			(at 109.22 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3019,7 +3028,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 109.22 116.84 0)
+			(at 109.22 128.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3029,7 +3038,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 109.22 111.76 0)
+			(at 109.22 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3040,7 +3049,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 109.22 111.76 0)
+			(at 109.22 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3051,7 +3060,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 109.22 111.76 0)
+			(at 109.22 123.19 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3621,6 +3630,98 @@
 			(project "Ground-Powering-Unit"
 				(path "/63b2c836-08da-46d0-ba2b-3d7f0128728d"
 					(reference "#PWR08")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 109.22 97.79 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "ffacb7b5-137e-40a7-a7c3-ee72a205663d")
+		(property "Reference" "D4"
+			(at 113.03 96.774 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "BLUE_LED"
+			(at 113.03 99.314 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 109.22 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 109.22 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 109.22 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 109.22 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "26f4ee64-bbe1-4ba6-bd26-5a5cf6392560")
+		)
+		(pin "1"
+			(uuid "da08c1c5-62a5-4414-a340-43492c287a65")
+		)
+		(instances
+			(project "Ground-Powering-Unit"
+				(path "/63b2c836-08da-46d0-ba2b-3d7f0128728d"
+					(reference "D4")
 					(unit 1)
 				)
 			)
